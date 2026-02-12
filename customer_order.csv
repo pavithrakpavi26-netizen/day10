@@ -1,0 +1,6 @@
+order_id,customer_name,date,location,price,quantity
+101,Sneha,02-2-10, Bengaluru,500,2
+102,pavitra,03-8-2025, mysuru,,1
+103,Anita,20-sep-2023,NEW YORK ,300,
+104, sanjana,04-feb-2003,Bidar  ,700,3
+104,deepika, 07-8-2019,tamil nadu,700,3
